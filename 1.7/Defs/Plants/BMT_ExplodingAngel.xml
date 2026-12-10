@@ -16,6 +16,7 @@
 		<selectable>true</selectable>
 		<specialDisplayRadius>4</specialDisplayRadius>
 		<tickerType>Normal</tickerType>
+		<pathCost>50</pathCost>
 		<plant>
 			<immatureGraphicPath>BMT_Caverns/Things/Plant/ExplodingAngel/ExplodingAngelImmature</immatureGraphicPath>
 			<fertilityMin>0.75</fertilityMin>
