@@ -156,7 +156,7 @@
 		<disableShadows>true</disableShadows>
 		<disableSkyLighting>false</disableSkyLighting>
 		<noAmbientWind>true</noAmbientWind>
-		<constantOutdoorTemperature>55</constantOutdoorTemperature>
+		<constantOutdoorTemperature>95</constantOutdoorTemperature>
 		<soundsAmbient>
 			<li>BMT_Ambient_FungalForest</li>
 		</soundsAmbient>

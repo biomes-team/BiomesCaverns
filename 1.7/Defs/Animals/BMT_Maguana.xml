@@ -6,7 +6,7 @@
 		<label>maguana</label>
 		<description>The patterning on the skin of this relative of the surface iguana resembles both cooled and hot magma, seemingly to blend in with the volatile environment within the cavern systems. They are naturally immune to fire due to the special composition of their flesh.</description>
 		<statBases>
-			<MoveSpeed>0.6</MoveSpeed>
+			<MoveSpeed>1.5</MoveSpeed>
 			<MarketValue>980</MarketValue>
 			<ComfyTemperatureMin>37.7778</ComfyTemperatureMin>
 			<ComfyTemperatureMax>352.222</ComfyTemperatureMax>

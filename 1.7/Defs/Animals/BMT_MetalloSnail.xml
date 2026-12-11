@@ -75,7 +75,7 @@
 			<baseHungerRate>0.605</baseHungerRate>
 			<baseBodySize>0.85</baseBodySize>
 			<baseHealthScale>2</baseHealthScale>
-			<foodType>OmnivoreAnimal</foodType>
+			<foodType>OmnivoreRoughAnimal</foodType>
 			<packAnimal>false</packAnimal>
 			<lifeExpectancy>35</lifeExpectancy>
 			<trainability>None</trainability>
