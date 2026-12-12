@@ -25,6 +25,10 @@
 			<growOptimalGlow>0</growOptimalGlow>
 			<fertilityMin>0.1</fertilityMin>
 			<fertilitySensitivity>0.1</fertilitySensitivity>
+			<minGrowthTemperature>-50</minGrowthTemperature>		
+			<maxGrowthTemperature>352.222</maxGrowthTemperature>
+			<minOptimalGrowthTemperature>-50</minOptimalGrowthTemperature>		
+			<maxOptimalGrowthTemperature>352.222</maxOptimalGrowthTemperature>
 			<wildClusterRadius>3</wildClusterRadius>
 			<wildClusterWeight>1000</wildClusterWeight>
 			<growDays>5</growDays>
