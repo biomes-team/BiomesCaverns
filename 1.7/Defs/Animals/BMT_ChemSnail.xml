@@ -7,7 +7,7 @@
 		<statBases>
 			<MoveSpeed>1.2</MoveSpeed>
 			<ComfyTemperatureMin>-10</ComfyTemperatureMin>
-			<ComfyTemperatureMax>45</ComfyTemperatureMax>
+			<ComfyTemperatureMax>352.222</ComfyTemperatureMax>
 			<MarketValue>100</MarketValue>
 			<FilthRate>0</FilthRate>
 			<Wildness>0.60</Wildness>

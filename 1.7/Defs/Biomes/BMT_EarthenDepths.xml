@@ -57,8 +57,8 @@
 					<temperature>
 						<value supplier="randomValueWorld">
 							<seedMask>TempED</seedMask>
-							<min>50</min>
-							<max>90</max>
+							<min>30</min>
+							<max>50</max>
 						</value>
 					</temperature>
 				</worldTileOverrides>
@@ -273,6 +273,7 @@
 			<BMT_FireSalamander>0.2</BMT_FireSalamander>
 			<BMT_Maguana>0.5</BMT_Maguana>
 			<BMT_MetalloSnail>0.35</BMT_MetalloSnail>
+			<BMT_ChemSnail>0.35</BMT_ChemSnail>
 			<BMT_PodWorm>0.0001</BMT_PodWorm>
 			<BMT_Pillbug>0.2</BMT_Pillbug>
 			<BMT_Woollybat>0.05</BMT_Woollybat>
