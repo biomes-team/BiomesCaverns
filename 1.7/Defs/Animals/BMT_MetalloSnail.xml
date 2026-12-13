@@ -194,7 +194,7 @@
 		<graphicData>
 			<texPath>BMT_Caverns/Things/Item/Eggs/BeanBugEggs</texPath>
 			<color>(102,84,49)</color>
-			<drawSize>1.7</drawSize>
+			<drawSize>1</drawSize>
 		</graphicData>
 		<statBases>
 			<MarketValue>20.0</MarketValue>
@@ -215,7 +215,7 @@
 		<graphicData>
 			<texPath>BMT_Caverns/Things/Item/Eggs/BeanBugEggs</texPath>
 			<color>(92,74,39)</color>
-			<drawSize>1.7</drawSize>
+			<drawSize>1</drawSize>
 		</graphicData>
 		<statBases>
 			<MarketValue>10.0</MarketValue>
