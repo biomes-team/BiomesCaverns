@@ -15,7 +15,7 @@
 			<MoveSpeed>4</MoveSpeed>
 			<MarketValue>145</MarketValue>
 			<ComfyTemperatureMin>-25</ComfyTemperatureMin>
-			<ComfyTemperatureMax>500</ComfyTemperatureMax>
+			<ComfyTemperatureMax>352.222</ComfyTemperatureMax>
 			<FilthRate>2</FilthRate>
 			<Wildness>0.10</Wildness>
 		</statBases>

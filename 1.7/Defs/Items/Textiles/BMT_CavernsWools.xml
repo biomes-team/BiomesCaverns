@@ -4,7 +4,7 @@
   <ThingDef ParentName="WoolBase">
     <defName>BMT_BatWool</defName>
     <label>bat wool</label>
-    <description>Bat's wool. It provides good insulation.</description>
+    <description>Wool from a species of giant cave bat. It provides good insulation against the cold, but much less so against the heat.</description>
     <possessionCount>30</possessionCount>
     <statBases>
       <StuffPower_Insulation_Cold>26</StuffPower_Insulation_Cold>
