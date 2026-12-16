@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<ThingDef ParentName="BMT_CaveTreeBase">
+	<ThingDef ParentName="BMT_CaveBushBase">
 		<defName>BMT_StinkLattice</defName>
 		<label>stink lattice</label>
 		<description>The gasses from this latice-like fungus smell like a rotting corpse.</description>
