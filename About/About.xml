@@ -23,6 +23,11 @@
       <steamWorkshopUrl>steam://url/CommunityFilePage/2038000893</steamWorkshopUrl>
     </li>
     <li>
+      <packageId>BiomesTeam.CoreFramework</packageId>
+      <displayName>Biomes! Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
       <packageId>m00nl1ght.GeologicalLandforms</packageId>
       <displayName>Geological Landforms</displayName>
       <steamWorkshopUrl>steam://url/CommunityFilePage/2773943594</steamWorkshopUrl>

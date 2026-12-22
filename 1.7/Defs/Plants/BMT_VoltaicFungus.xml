@@ -8,6 +8,7 @@
 			<texPath>BMT_Caverns/Things/Plant/VoltaicFungus</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
 		</graphicData>
+		<tickerType>Rare</tickerType>
     <statBases>
       <Beauty>1</Beauty>
       <BeautyOutdoors>2</BeautyOutdoors>
@@ -35,16 +36,24 @@
 			<mustBeWildToSow>false</mustBeWildToSow>
 			<warnIfMarkedForCut>true</warnIfMarkedForCut>
 			<lifespanDaysPerGrowDays>30</lifespanDaysPerGrowDays>
+			<sowResearchPrerequisites  Inherit="False" >
+				<li>BMT_AdvancedFungi</li>
+				<li>Electricity</li>
+			</sowResearchPrerequisites>
 		</plant>
 		<comps>
 			<li Class="CompProperties_Power">
 			 <compClass>CompPowerPlant</compClass>
-			 <basePowerConsumption>0</basePowerConsumption>
+			 <basePowerConsumption>-500</basePowerConsumption>
 			<transmitsPower>true</transmitsPower>
 			</li>
-			<li Class="CompProperties_Facility">
+		<!--	<li Class="CompProperties_Facility">
 				<maxSimultaneous>55</maxSimultaneous>
 				<maxDistance>4</maxDistance>
+			</li> -->
+			<li Class="CompProperties_Glower">
+				<glowRadius>3</glowRadius>
+				<glowColor>(241,229,119,0)</glowColor>
 			</li>
 		</comps>
 	</ThingDef>
