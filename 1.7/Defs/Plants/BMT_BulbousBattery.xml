@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="BMT_CaveTreeBase">
+		<defName>BMT_BulbousBattery</defName>
+		<label>voltaic fungus</label>
+		<description>A twisty fungal tree. Slow-growing, but yields a lot of usable material.</description>
+		<graphicData>
+			<texPath>BMT_Caverns/Things/Plant/BulbousBattery</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+		</graphicData>
+		<tickerType>Rare</tickerType>
+    <statBases>
+      <Beauty>1</Beauty>
+      <BeautyOutdoors>2</BeautyOutdoors>
+      <Flammability>0.75</Flammability>
+      <MaxHitPoints>300</MaxHitPoints>
+    </statBases>
+    <ingestible />
+		<plant>
+			<wildClusterRadius>3</wildClusterRadius>
+			<wildClusterWeight>1000</wildClusterWeight>
+			<visualSizeRange>1.5~2.1</visualSizeRange>
+			<sowMinSkill>8</sowMinSkill>
+			<pollution>Any</pollution>
+			<growDays>15</growDays>
+			<growMinGlow>0</growMinGlow>
+			<fertilityMin>0.1</fertilityMin>
+			<fertilitySensitivity>0.5</fertilitySensitivity>
+			<dieIfLeafless>false</dieIfLeafless>
+			<topWindExposure>0</topWindExposure>
+			<harvestWork>500</harvestWork>
+			<harvestYield>40</harvestYield>
+			<wildOrder>3</wildOrder>
+			<neverBlightable>true</neverBlightable>
+			<treeLoversCareIfChopped>true</treeLoversCareIfChopped>
+			<mustBeWildToSow>false</mustBeWildToSow>
+			<warnIfMarkedForCut>true</warnIfMarkedForCut>
+			<lifespanDaysPerGrowDays>30</lifespanDaysPerGrowDays>
+			<sowResearchPrerequisites  Inherit="False" >
+				<li>BMT_AdvancedFungi</li>
+				<li>Electricity</li>
+			</sowResearchPrerequisites>
+		</plant>
+		<comps>
+			<li Class="CompProperties_Battery">
+				<storedEnergyMax>600</storedEnergyMax>
+				<efficiency>0.5</efficiency>
+				<shortCircuitInRain>false</shortCircuitInRain>
+				<transmitsPower>true</transmitsPower>
+			</li>
+		<!--	<li Class="CompProperties_Facility">
+				<maxSimultaneous>55</maxSimultaneous>
+				<maxDistance>4</maxDistance>
+			</li> -->
+			<li Class="CompProperties_Glower">
+				<glowRadius>3</glowRadius>
+				<glowColor>(241,229,119,0)</glowColor>
+			</li>
+		</comps>
+	</ThingDef>
+</Defs>

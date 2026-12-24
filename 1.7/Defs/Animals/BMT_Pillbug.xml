@@ -136,7 +136,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>BMT_Caverns/Things/Animal/Pillbug/Pillbug</texPath>
+					<texPath>BMT_Caverns/Things/Animal/Pillbug/PillbugBaby</texPath>
 					<drawSize>0.60</drawSize>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>

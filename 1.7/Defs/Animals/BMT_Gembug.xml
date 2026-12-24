@@ -154,7 +154,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>BMT_Caverns/Things/Animal/Gembug/Blue/Jewelbug</texPath>
+					<texPath>BMT_Caverns/Things/Animal/Gembug/Blue/JewelbugBaby</texPath>
 					<drawSize>0.9</drawSize>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
