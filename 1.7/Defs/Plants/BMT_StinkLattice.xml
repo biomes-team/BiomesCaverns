@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<ThingDef ParentName="BMT_CaveBushBase">
+	<ThingDef ParentName="BMT_CaveTreeBase">
 		<defName>BMT_StinkLattice</defName>
 		<label>stink lattice</label>
 		<description>The gasses from this latice-like fungus smell like a rotting corpse.</description>
@@ -34,9 +34,9 @@
 			<wildOrder>2</wildOrder>
 			<wildEqualLocalDistribution>false</wildEqualLocalDistribution>
 			<neverBlightable>true</neverBlightable>
-			<harvestTag Inherit="False"/>
-			<harvestedThingDef Inherit="False"/>
-			<harvestYield Inherit="False"/>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>RawFungus</harvestedThingDef>
+			<harvestYield>1</harvestYield>
 			<burnedThingDef Inherit="False"/>
 			<smashedThingDef Inherit="False"/>
 			<choppedThingDef Inherit="False"/>
@@ -55,11 +55,6 @@
 				<growthProgress>0.6</growthProgress>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="BiomesCore.DefModExtensions.CustomGraphicsPlantDef">
-				<forceUseImmature>true</forceUseImmature>
-			</li>
-		</modExtensions>
 	</ThingDef>
 
 	<EffecterDef MayRequire="Ludeon.RimWorld.Biotech">
