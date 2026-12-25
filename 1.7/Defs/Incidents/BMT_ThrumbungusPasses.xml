@@ -2,7 +2,7 @@
 <Defs>
 	<IncidentDef>
 		<defName>BMT_ThrumbungusPasses</defName>
-		<label>thrumbungus pass</label>
+		<label>ceromold pass</label>
 		<category>Misc</category>
 		<targetTags>
 			<li>Map_PlayerHome</li>

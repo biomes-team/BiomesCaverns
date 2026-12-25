@@ -2,8 +2,8 @@
 <Defs>
 	<ThingDef ParentName="ResourceBase">
 		<defName>BMT_ThrumbungusShroom</defName>
-		<label>Thrumbungus mushroom</label>
-		<description>The spore filled mushroom of a thrumbungus. Pieces of it can be lobbed as weapons, spreading toxic spores.</description>
+		<label>Ceromold mushroom</label>
+		<description>The spore filled mushroom of a Ceromold. Pieces of it can be lobbed as weapons, spreading toxic spores.</description>
 		<graphicData>
 			<texPath>BMT_Caverns/Things/Item/ThrumbungusShroom/ThrumbungusShroom</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
