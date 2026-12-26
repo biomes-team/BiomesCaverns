@@ -200,10 +200,15 @@
 			<MarketValue>20.0</MarketValue>
 			<DeteriorationRate>0</DeteriorationRate>
 		</statBases>
-		<comps>
+		<comps Inherit="false">
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>8</hatcherDaystoHatch>
 				<hatcherPawn>BMT_MetalloSnail</hatcherPawn>
+			</li>
+			<li Class="CompProperties_TemperatureRuinable">
+				<minSafeTemperature>20</minSafeTemperature>
+				<maxSafeTemperature>352.222</maxSafeTemperature>
+				<progressPerDegreePerTick>0.00003</progressPerDegreePerTick>
 			</li>
 		</comps>
 	</ThingDef>

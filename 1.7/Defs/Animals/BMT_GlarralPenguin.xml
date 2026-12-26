@@ -180,10 +180,15 @@
 			<MarketValue>30.0</MarketValue>
 			<DeteriorationRate>0</DeteriorationRate>
 		</statBases>
-		<comps>
+		<comps Inherit="false">
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>2</hatcherDaystoHatch>
 				<hatcherPawn>BMT_GlarralPenguin</hatcherPawn>
+			</li>
+			<li Class="CompProperties_TemperatureRuinable">
+				<minSafeTemperature>-150</minSafeTemperature>
+				<maxSafeTemperature>30</maxSafeTemperature>
+				<progressPerDegreePerTick>0.00003</progressPerDegreePerTick>
 			</li>
 		</comps>
 		<ingestible>

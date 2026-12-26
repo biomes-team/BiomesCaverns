@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<ThingDef ParentName="BaseHare">
+	<ThingDef ParentName="AnimalThingBase">
 		<defName>BMT_FreezerFrog</defName>
 		<label>freezer frog</label>
 		<description>This small, herbivorous frog has special chemicals in its blood that allow it to survive in sub-zero temperatures. Due to the scarcity of liquid water, their young hatch into miniature adults rather than tadpoles.</description>
@@ -21,6 +21,7 @@
 			</li>
 		</comps>
 		<race>
+			<body>QuadrupedAnimalWithPaws</body>		
 			<baseBodySize>0.75</baseBodySize>
 			<baseHungerRate>0.415</baseHungerRate>
 			<baseHealthScale>0.8</baseHealthScale>
@@ -32,13 +33,35 @@
 				<li>(0.0, 0, -0.07)</li>
 				<li>(-0.19, 0, 0)</li>
 			</headPosPerRotation>
+			<lifeExpectancy>10</lifeExpectancy>
+			<useMeatFrom>BMT_Maxolotl</useMeatFrom>
+			<trainability>None</trainability>
+			<lifeStageAges>
+				<li>
+					<def>AnimalBabyTiny</def>
+					<minAge>0</minAge>
+				</li>
+				<li>
+					<def>AnimalJuvenile</def>
+					<minAge>0.12</minAge>
+				</li>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0.2</minAge>
+					<soundWounded>Pawn_Iguana_Wounded</soundWounded>
+					<soundDeath>Pawn_Iguana_Death</soundDeath>
+					<soundCall>Pawn_Iguana_Call</soundCall>
+					<soundAngry>Pawn_Iguana_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
 		</race>
 	</ThingDef>
 
-	<PawnKindDef ParentName="HareBase">
+	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>BMT_FreezerFrog</defName>
 		<label>freezer frog</label>
 		<race>BMT_FreezerFrog</race>
+		<combatPower>30</combatPower>
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
@@ -96,10 +119,15 @@
 		<statBases>
 			<MarketValue>7.0</MarketValue>
 		</statBases>
-		<comps>
+		<comps Inherit="false">
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>3.5</hatcherDaystoHatch>
 				<hatcherPawn>BMT_FreezerFrog</hatcherPawn>
+			</li>
+			<li Class="CompProperties_TemperatureRuinable">
+				<minSafeTemperature>-150</minSafeTemperature>
+				<maxSafeTemperature>30</maxSafeTemperature>
+				<progressPerDegreePerTick>0.00003</progressPerDegreePerTick>
 			</li>
 		</comps>
 	</ThingDef>

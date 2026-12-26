@@ -9,8 +9,8 @@
 			<MoveSpeed>2</MoveSpeed>
 			<LeatherAmount>2</LeatherAmount>
 			<MarketValue>100</MarketValue>
-			<ComfyTemperatureMin>-25</ComfyTemperatureMin>
-			<ComfyTemperatureMax>60</ComfyTemperatureMax>
+			<ComfyTemperatureMin>37.7778</ComfyTemperatureMin>
+			<ComfyTemperatureMax>352.222</ComfyTemperatureMax>
 			<Flammability>0</Flammability>
 			<Wildness>0.50</Wildness>
 		</statBases>
@@ -143,8 +143,8 @@
 			<ArmorRating_Heat>0.3</ArmorRating_Heat>
 			<LeatherAmount>0</LeatherAmount>
 			<MarketValue>100</MarketValue>
-			<ComfyTemperatureMin>-25</ComfyTemperatureMin>
-			<ComfyTemperatureMax>60</ComfyTemperatureMax>
+			<ComfyTemperatureMin>37.7778</ComfyTemperatureMin>
+			<ComfyTemperatureMax>352.222</ComfyTemperatureMax>
 			<Flammability>0.0</Flammability>
 			<ToxicResistance>1</ToxicResistance>
 			<ToxicEnvironmentResistance MayRequire="Ludeon.RimWorld.Biotech">0.9</ToxicEnvironmentResistance>
@@ -385,10 +385,15 @@
 		<statBases>
 			<MarketValue>40</MarketValue>
 		</statBases>
-		<comps>
+		<comps Inherit="false">
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>3</hatcherDaystoHatch>
 				<hatcherPawn>BMT_FoundryBeetleLarvae</hatcherPawn>
+			</li>
+			<li Class="CompProperties_TemperatureRuinable">
+				<minSafeTemperature>0</minSafeTemperature>
+				<maxSafeTemperature>352.222</maxSafeTemperature>
+				<progressPerDegreePerTick>0.00003</progressPerDegreePerTick>
 			</li>
 		</comps>
 	</ThingDef>

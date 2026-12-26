@@ -208,10 +208,15 @@
 		<statBases>
 			<MarketValue>30.0</MarketValue>
 		</statBases>
-		<comps>
+		<comps Inherit="false">
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>2</hatcherDaystoHatch>
 				<hatcherPawn>BMT_FrostweaverSpider</hatcherPawn>
+			</li>
+			<li Class="CompProperties_TemperatureRuinable">
+				<minSafeTemperature>-150</minSafeTemperature>
+				<maxSafeTemperature>30</maxSafeTemperature>
+				<progressPerDegreePerTick>0.00003</progressPerDegreePerTick>
 			</li>
 		</comps>
 	</ThingDef>

@@ -183,10 +183,15 @@
 		<statBases>
 			<MarketValue>40</MarketValue>
 		</statBases>
-		<comps>
+		<comps Inherit="false">
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>5.5</hatcherDaystoHatch>
 				<hatcherPawn>BMT_Maguana</hatcherPawn>
+			</li>
+			<li Class="CompProperties_TemperatureRuinable">
+				<minSafeTemperature>20</minSafeTemperature>
+				<maxSafeTemperature>352.222</maxSafeTemperature>
+				<progressPerDegreePerTick>0.00003</progressPerDegreePerTick>
 			</li>
 		</comps>
 	</ThingDef>
