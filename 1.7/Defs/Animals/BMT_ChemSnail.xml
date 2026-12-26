@@ -121,21 +121,21 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>BMT_Caverns/Things/Animal/ChemSnail/ChemSnail</texPath>
-					<drawSize>2.2</drawSize>
+					<drawSize>1.2</drawSize>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
 					<texPath>BMT_Caverns/Things/Animal/ChemSnail/Dessicated_ChemSnail</texPath>
-					<drawSize>2.2</drawSize>
+					<drawSize>1.2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
 					<texPath>BMT_Caverns/Things/Animal/ChemSnail/ChemSnail</texPath>
-					<drawSize>3.2</drawSize>
+					<drawSize>3.0</drawSize>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
 					<texPath>BMT_Caverns/Things/Animal/ChemSnail/Dessicated_ChemSnail</texPath>
-					<drawSize>3.2</drawSize>
+					<drawSize>3.0</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
