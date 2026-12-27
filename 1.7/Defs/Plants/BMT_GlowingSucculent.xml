@@ -27,6 +27,7 @@
 			<dieIfLeafless>true</dieIfLeafless>
 			<growMinGlow>0</growMinGlow>
 			<growOptimalGlow>0</growOptimalGlow>
+			<maxMeshCount>4</maxMeshCount>
 			<growDays>4</growDays>
 			<topWindExposure>0</topWindExposure>
 			<visualSizeRange>0.3~1.05</visualSizeRange>

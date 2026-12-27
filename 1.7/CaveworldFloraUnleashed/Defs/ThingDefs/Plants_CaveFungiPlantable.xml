@@ -36,7 +36,6 @@
 			<fertilityMin>0.1</fertilityMin>
 			<wildClusterRadius>7</wildClusterRadius>
 			<wildClusterWeight>250</wildClusterWeight>
-			<topWindExposure>0.1</topWindExposure>
 			<harvestMinGrowth>0.90</harvestMinGrowth>
 			<harvestWork>50</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -53,7 +52,8 @@
 			<sowMinSkill>7</sowMinSkill>	  
 			<wildOrder>0</wildOrder>
 		  <purpose>Food</purpose>
-		  <humanFoodPlant>true</humanFoodPlant>			
+		  <humanFoodPlant>true</humanFoodPlant>	
+		  <topWindExposure>0</topWindExposure>		  
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">
@@ -96,7 +96,6 @@
 			<fertilityMin>0.1</fertilityMin>
 			<wildClusterRadius>3</wildClusterRadius>
 			<wildClusterWeight>250</wildClusterWeight>
-			<topWindExposure>0.1</topWindExposure>
 			<harvestMinGrowth>0.90</harvestMinGrowth>
 			<harvestWork>50</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -112,7 +111,8 @@
 			</sowResearchPrerequisites>	  
 			<wildOrder>0</wildOrder>
       <purpose>Food</purpose>
-      <humanFoodPlant>true</humanFoodPlant>			
+      <humanFoodPlant>true</humanFoodPlant>	
+		  <topWindExposure>0</topWindExposure>		  
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">
@@ -154,7 +154,6 @@
 			<fertilityMin>0.1</fertilityMin>
 			<wildClusterRadius>6</wildClusterRadius>
 			<wildClusterWeight>250</wildClusterWeight>
-			<topWindExposure>0.2</topWindExposure>
 			<harvestMinGrowth>0.90</harvestMinGrowth>
 			<harvestWork>50</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -170,7 +169,8 @@
 			</sowTags>
 			<sowResearchPrerequisites>
 				<li>BMT_ResearchMushrooms</li>
-			</sowResearchPrerequisites>			
+			</sowResearchPrerequisites>		
+		  <topWindExposure>0</topWindExposure>				
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">
@@ -213,7 +213,6 @@
 			<fertilityMin>0.1</fertilityMin>
 			<wildClusterRadius>5</wildClusterRadius>
 			<wildClusterWeight>250</wildClusterWeight>
-			<topWindExposure>0.4</topWindExposure>
 			<harvestMinGrowth>0.90</harvestMinGrowth>
 			<harvestWork>50</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -228,7 +227,8 @@
 				<li>BMT_ResearchMushrooms</li>
 			</sowResearchPrerequisites>	
       <purpose>Food</purpose>
-      <humanFoodPlant>true</humanFoodPlant>			
+      <humanFoodPlant>true</humanFoodPlant>	
+		  <topWindExposure>0</topWindExposure>		  
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">
@@ -273,7 +273,6 @@
 			<fertilityMin>0.1</fertilityMin>
 			<wildClusterRadius>4</wildClusterRadius>
 			<wildClusterWeight>250</wildClusterWeight>
-			<topWindExposure>0.3</topWindExposure>
 			<harvestMinGrowth>0.90</harvestMinGrowth>
 			<harvestWork>100</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -289,6 +288,7 @@
 			</sowResearchPrerequisites>
 			<sowMinSkill>8</sowMinSkill>	  
 			<wildOrder>0</wildOrder>
+			<topWindExposure>0</topWindExposure>	
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">
@@ -332,7 +332,6 @@
 			<fertilityMin>0.1</fertilityMin>
 			<wildClusterRadius>1</wildClusterRadius>
 			<wildClusterWeight>250</wildClusterWeight>
-			<topWindExposure>0.2</topWindExposure>
 			<harvestMinGrowth>0.90</harvestMinGrowth>
 			<harvestWork>100</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -345,6 +344,7 @@
 				<li>BMT_ResearchMushrooms</li>
 			</sowResearchPrerequisites>	  
 			<wildOrder>0</wildOrder>
+		  <topWindExposure>0</topWindExposure>	
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">

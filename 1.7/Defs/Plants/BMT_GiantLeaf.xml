@@ -3,15 +3,17 @@
 	
 	<ThingDef ParentName="PlantBase">
 		<defName>BMT_GiantLeaf</defName>
-		<label>giant leaf</label>
-		<description>A giant and very impressive edible leaf that has adapted to darkness. Gathers water and mineral elements from the ground.</description>
+		<label>giant's fingers</label>
+		<description>A large-tendriled fungus that grows in shallow caves. While rather ugly, it is still edible.</description>
 		<statBases>
 			<MaxHitPoints>85</MaxHitPoints>
 			<Nutrition>0.20</Nutrition>
-			<Flammability>1</Flammability>
+			<Flammability>0.5</Flammability>
+			<Beauty>-4</Beauty>
+			<BeautyOutdoors>-4</BeautyOutdoors>
 		</statBases>
 		<graphicData>
-			<texPath>BMT_Caverns/Things/Plant/GiantLeaf</texPath>
+			<texPath>BMT_Caverns/Things/Plant/GiantsFingerGrown</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
 			<shadowData>
 				<volume>(0.1, 0.2, 0.1)</volume>
@@ -35,7 +37,7 @@
 				<li>Ground</li>
 			</sowTags>
 			<harvestTag>Standard</harvestTag>
-			<harvestedThingDef>BMT_RawGiantLeaf</harvestedThingDef>
+			<harvestedThingDef>RawFungus</harvestedThingDef>
 			<visualSizeRange>0.5~1.3</visualSizeRange>
 			<wildOrder>2</wildOrder>
 			<wildClusterRadius>10</wildClusterRadius>
@@ -43,6 +45,7 @@
 			<purpose>Food</purpose>
 			<humanFoodPlant>true</humanFoodPlant>
 			<interferesWithRoof>false</interferesWithRoof>
+			<immatureGraphicPath>BMT_Caverns/Things/Plant/GiantsFinger/GiantsFingerImmature</immatureGraphicPath>
 		</plant>
 	</ThingDef>
 	<!-- fruit -->
