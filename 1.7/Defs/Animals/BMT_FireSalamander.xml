@@ -133,7 +133,7 @@
 					<drawSize>0.5</drawSize>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>BMT_Caverns/Things/Animal/FireSalamander/FireSalamander</texPath>
+					<texPath>BMT_Caverns/Things/Animal/FireSalamander/Dessicated_FireSalamander</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -143,7 +143,7 @@
 					<drawSize>1.0</drawSize>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>BMT_Caverns/Things/Animal/FireSalamander/FireSalamander</texPath>
+					<texPath>BMT_Caverns/Things/Animal/FireSalamander/Dessicated_FireSalamander</texPath>
 					<drawSize>1.0</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -157,7 +157,7 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>BMT_Caverns/Things/Animal/FireSalamander/FireSalamander</texPath>
+					<texPath>BMT_Caverns/Things/Animal/FireSalamander/Dessicated_FireSalamander</texPath>
 					<drawSize>1.4</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>

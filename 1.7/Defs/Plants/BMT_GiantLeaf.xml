@@ -13,7 +13,7 @@
 			<BeautyOutdoors>-4</BeautyOutdoors>
 		</statBases>
 		<graphicData>
-			<texPath>BMT_Caverns/Things/Plant/GiantsFingerGrown</texPath>
+			<texPath>BMT_Caverns/Things/Plant/GiantsFinger/GiantsFingerGrown</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
 			<shadowData>
 				<volume>(0.1, 0.2, 0.1)</volume>
