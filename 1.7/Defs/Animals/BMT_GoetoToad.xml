@@ -25,6 +25,7 @@
 			<lifeExpectancy>0.1</lifeExpectancy>
 	        <waterSeeker>true</waterSeeker>
 			<waterCellCost>1</waterCellCost>
+			<alwaysAwake>true</alwaysAwake>
 			<lifeStageAges>
 				<li>
 					<def>AnimalBabyTiny</def>
